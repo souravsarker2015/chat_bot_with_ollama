@@ -112,4 +112,3 @@ chat_bot_with_ollama/
 
 ## 📄 License
 
-MIT
